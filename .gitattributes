@@ -1,0 +1,2 @@
+*.h5 filter=lfs diff=lfs merge=lfs -text
+malaria_prediction.h5 filter=lfs diff=lfs merge=lfs -text
